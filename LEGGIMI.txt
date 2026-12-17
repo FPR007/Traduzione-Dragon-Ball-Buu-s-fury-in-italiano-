@@ -1,0 +1,8 @@
+E' presente la rom già tradotta, il testo, ed i due codici py:
+
+
+buus_fury_text_tool.py per esatrarre il .txt
+
+applica.py per applicare il .txt
+
+nel caos si voglia modificare la traduzione lo si potrà fare autonomamente 
